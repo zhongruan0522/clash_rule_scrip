@@ -558,6 +558,7 @@ payload:
   - DOMAIN,dl.l.google.com
   - DOMAIN,dl.snipaste.com
   - DOMAIN,dl.vanadium.app
+  - DOMAIN,download.cue.im
   - DOMAIN,dw.uptodown.net
   - DOMAIN-SUFFIX,edge.kernel.org
   - DOMAIN,fdisk.5play.app
@@ -1035,6 +1036,7 @@ payload:
   - DOMAIN,pkgs.tailscale.com
   - DOMAIN,registry.npmjs.com
   - DOMAIN,registry.npmjs.org
+  - DOMAIN,releases.astral.sh
   - DOMAIN,repo.sleeping.town
   - DOMAIN,repo2.shinjiru.com
   - DOMAIN-SUFFIX,s3-1.amazonaws.com
