@@ -562,6 +562,7 @@ payload:
   - DOMAIN,dw.uptodown.net
   - DOMAIN-SUFFIX,edge.kernel.org
   - DOMAIN,fdisk.5play.app
+  - DOMAIN,files.vmpal.com
   - DOMAIN-SUFFIX,finkmirrors.net
   - DOMAIN,fr2.rpmfind.net
   - DOMAIN,ftp.corbina.net
