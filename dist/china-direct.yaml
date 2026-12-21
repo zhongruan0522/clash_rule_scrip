@@ -117297,8 +117297,10 @@ payload:
   - DOMAIN,token-plan.maas.qwencloudapi.com
   - DOMAIN-SUFFIX,qoder.cn
   - DOMAIN-SUFFIX,qoder.com.cn
+  - DOMAIN-SUFFIX,qwen.com
   - DOMAIN,ernie.baidu.com
   - DOMAIN,qianfan.baidubce.com
+  - DOMAIN,wenxin.baidu.com
   - DOMAIN,yiyan.baidu.com
   - DOMAIN,api.modelarts-maas.com
   - DOMAIN,agent.xfyun.cn
@@ -117314,16 +117316,21 @@ payload:
   - DOMAIN,xinghuo.xfyun.cn
   - DOMAIN,console.xfyun.cn
   - DOMAIN,sso.xfyun.cn
+  - DOMAIN-SUFFIX,kling.ai
+  - DOMAIN-SUFFIX,libtv.com
+  - DOMAIN,liblibai-online.liblib.cloud
+  - DOMAIN,liblibai-web-static.liblib.cloud
   - DOMAIN-SUFFIX,longcat.ai
   - DOMAIN-SUFFIX,longcat.com
-  - DOMAIN,api.minimax.io
+  - DOMAIN,filecdn.minimax.chat
+  - DOMAIN-SUFFIX,minimax.cn
   - DOMAIN,api-inference.modelscope.ai
   - DOMAIN-SUFFIX,modelscope.com
-  - DOMAIN,api.kimi.ai
   - DOMAIN-SUFFIX,ppio.cn
   - DOMAIN-SUFFIX,ppio.com
   - DOMAIN-SUFFIX,siliconflow.com
   - DOMAIN-SUFFIX,stepfun.ai
+  - DOMAIN-SUFFIX,tabbit.ai
   - DOMAIN,api.hunyuan.cloud.tencent.com
   - DOMAIN,hunyuan.tencentcloudapi.com
   - DOMAIN,tokenhub-intl.tencentmaas.com

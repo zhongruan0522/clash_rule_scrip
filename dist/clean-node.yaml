@@ -109,6 +109,8 @@ payload:
   - DOMAIN-SUFFIX,mcpservertest.online
   - DOMAIN-SUFFIX,muthos.com
   - DOMAIN-SUFFIX,sillylittleguy.org
+  - DOMAIN-SUFFIX,anythingllm.com
+  - DOMAIN-SUFFIX,artificialanalysis.ai
   - DOMAIN-SUFFIX,augmentcode.com
   - PROCESS-NAME,Augment
   - PROCESS-NAME,Augment.exe
@@ -120,6 +122,7 @@ payload:
   - DOMAIN-SUFFIX,ciciai.com
   - DOMAIN-SUFFIX,ciciaicdn.com
   - DOMAIN-SUFFIX,coze.com
+  - DOMAIN-SUFFIX,dola.com
   - DOMAIN-SUFFIX,lf3-static.bytednsdoc.com
   - DOMAIN-SUFFIX,marscode.com
   - DOMAIN-SUFFIX,sf16-short-sg.bytedapm.com
@@ -138,6 +141,7 @@ payload:
   - DOMAIN-SUFFIX,comfy.org
   - DOMAIN-SUFFIX,comfyregistry.org
   - DOMAIN-SUFFIX,commandcode.ai
+  - DOMAIN-SUFFIX,context7.com
   - DOMAIN-SUFFIX,continue.dev
   - DOMAIN,copilot-reports.github.com
   - DOMAIN,location.microsoft.com
@@ -158,6 +162,7 @@ payload:
   - DOMAIN,gateway.bingviz.microsoft.net
   - DOMAIN,gateway.bingviz.microsoftapp.net
   - DOMAIN,origin-tracker.githubusercontent.com
+  - DOMAIN-SUFFIX,copilot-stg.com
   - DOMAIN-SUFFIX,crewai.com
   - DOMAIN-SUFFIX,cursor-cdn.com
   - DOMAIN-SUFFIX,cursor.com
@@ -169,7 +174,9 @@ payload:
   - PROCESS-NAME,cursor
   - DOMAIN-SUFFIX,deepinfra.com
   - DOMAIN-SUFFIX,descript.com
+  - DOMAIN-SUFFIX,deepwiki.com
   - DOMAIN-SUFFIX,devin.ai
+  - DOMAIN-SUFFIX,deepwiki.org
   - DOMAIN-SUFFIX,diabrowser.com
   - DOMAIN-SUFFIX,diabrowser.engineering
   - DOMAIN-SUFFIX,dify.ai
@@ -260,6 +267,7 @@ payload:
   - DOMAIN-SUFFIX,kiro.dev
   - DOMAIN-SUFFIX,langchain.com
   - DOMAIN-SUFFIX,leonardo.ai
+  - DOMAIN-SUFFIX,arena.ai
   - DOMAIN-SUFFIX,lmarena.ai
   - DOMAIN-SUFFIX,lmstudio.ai
   - DOMAIN-SUFFIX,lovable.dev
@@ -298,6 +306,8 @@ payload:
   - PROCESS-NAME,chatgpt
   - PROCESS-NAME,codex
   - IP-CIDR,199.47.142.0/23,no-resolve
+  - IP-CIDR,24.199.123.28/32,no-resolve
+  - IP-CIDR,64.23.132.171/32,no-resolve
   - IP-CIDR6,2604:f20::/32,no-resolve
   - IP-ASN,401518,no-resolve
   - DOMAIN,cdn.workos.com
@@ -318,9 +328,11 @@ payload:
   - DOMAIN-SUFFIX,searchgpt.com
   - DOMAIN-REGEX,^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$
   - DOMAIN-SUFFIX,openart.ai
+  - DOMAIN-SUFFIX,clawhub.ai
   - DOMAIN-SUFFIX,openclaw.ai
   - DOMAIN-SUFFIX,opencode.ai
   - DOMAIN-SUFFIX,openrouter.ai
+  - DOMAIN-SUFFIX,openspec.dev
   - DOMAIN-SUFFIX,otter.ai
   - DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
   - DOMAIN,pplx-res.cloudinary.com
@@ -377,6 +389,23 @@ payload:
   - DOMAIN-SUFFIX,youmind.com
   - DOMAIN-SUFFIX,youmind.site
   - DOMAIN-SUFFIX,zed.dev
+  - DOMAIN-SUFFIX,agentclientprotocol.com
+  - DOMAIN-SUFFIX,comfyci.org
+  - DOMAIN-SUFFIX,dreamgen.com
+  - DOMAIN-SUFFIX,magnific.com
+  - DOMAIN-SUFFIX,mozilla.ai
+  - DOMAIN-SUFFIX,notegpt.io
+  - DOMAIN-SUFFIX,novelai.net
+  - DOMAIN-SUFFIX,oystermercury.top
+  - DOMAIN-SUFFIX,plannotator.ai
+  - DOMAIN-SUFFIX,sider.ai
+  - DOMAIN-SUFFIX,spicywriter.com
+  - DOMAIN-SUFFIX,syntx.ai
+  - DOMAIN-SUFFIX,talkai.info
+  - DOMAIN-SUFFIX,tapnow.ai
+  - DOMAIN-SUFFIX,tripo3d.ai
+  - DOMAIN-SUFFIX,typesafe.ai
+  - DOMAIN-SUFFIX,undetectable.ai
   - DOMAIN,apple-events.akamaized.net
   - DOMAIN,appleworldwidedeveloper.hb-api.omtrdc.net
   - DOMAIN,appleworldwidedeveloper.sc.omtrdc.net
