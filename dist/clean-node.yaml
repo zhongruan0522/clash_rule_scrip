@@ -97,6 +97,7 @@ payload:
   - PROCESS-NAME,claude.exe
   - PROCESS-NAME,cowork-svc.exe
   - DOMAIN,cdn.growthbook.io
+  - DOMAIN,http-intake.logs.us5.datadoghq.com
   - DOMAIN,storage.googleapis.com
   - DOMAIN-SUFFIX,ant.dev
   - DOMAIN-SUFFIX,anthropic.team
@@ -144,6 +145,7 @@ payload:
   - DOMAIN-SUFFIX,context7.com
   - DOMAIN-SUFFIX,continue.dev
   - DOMAIN,copilot-reports.github.com
+  - DOMAIN,copilot-telemetry.githubusercontent.com
   - DOMAIN,location.microsoft.com
   - DOMAIN,odc.officeapps.live.com
   - DOMAIN,sydney.bing.com
@@ -155,6 +157,7 @@ payload:
   - DOMAIN,assets.msn.com
   - DOMAIN,bing-shopping.microsoft-falcon.io
   - DOMAIN,copilot-proxy.githubusercontent.com
+  - DOMAIN,copilot-telemetry-service.githubusercontent.com
   - DOMAIN,copilot-workspace.githubnext.com
   - DOMAIN,copilotprodattachments.blob.core.windows.net
   - DOMAIN,default.exp-tas.com
@@ -319,6 +322,7 @@ payload:
   - DOMAIN,api.statsig.com
   - DOMAIN,js.stripe.com
   - DOMAIN,openaiassets.blob.core.windows.net
+  - DOMAIN,rum.browser-intake-datadoghq.com
   - DOMAIN-SUFFIX,chatgpt.site
   - DOMAIN-SUFFIX,oaistatsig.com
   - DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
