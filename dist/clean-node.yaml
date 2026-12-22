@@ -153,7 +153,9 @@ payload:
   - DOMAIN-SUFFIX,cohere.ai
   - DOMAIN-SUFFIX,cohere.com
   - DOMAIN-SUFFIX,comfy.org
+  - DOMAIN-SUFFIX,comfyci.org
   - DOMAIN-SUFFIX,comfyregistry.org
+  - DOMAIN-SUFFIX,oystermercury.top
   - DOMAIN-SUFFIX,commandcode.ai
   - DOMAIN-SUFFIX,context7.com
   - DOMAIN-SUFFIX,continue.dev
@@ -306,6 +308,8 @@ payload:
   - DOMAIN-SUFFIX,groq.com
   - DOMAIN-SUFFIX,h2o.ai
   - DOMAIN-SUFFIX,hailuoai.video
+  - DOMAIN-SUFFIX,happyhorse.com
+  - DOMAIN-SUFFIX,happywan.com
   - DOMAIN-SUFFIX,hermes-agent.nousresearch.com
   - DOMAIN-SUFFIX,heygen.ai
   - DOMAIN-SUFFIX,heygen.com
@@ -344,6 +348,8 @@ payload:
   - DOMAIN-SUFFIX,ltx.studio
   - DOMAIN-SUFFIX,cdn-luma.com
   - DOMAIN-SUFFIX,lumalabs.ai
+  - DOMAIN-SUFFIX,magnific.ai
+  - DOMAIN-SUFFIX,magnific.com
   - DOMAIN-SUFFIX,manus.im
   - DOMAIN-SUFFIX,manuscdn.com
   - DOMAIN,ai.developer.meta.com
@@ -365,6 +371,7 @@ payload:
   - DOMAIN-SUFFIX,murf.ai
   - DOMAIN-SUFFIX,musicgpt.com
   - DOMAIN-SUFFIX,noiz.ai
+  - DOMAIN-SUFFIX,novelai.net
   - DOMAIN-SUFFIX,novita.ai
   - DOMAIN,build.nvidia.com
   - DOMAIN,integrate.api.nvidia.com
@@ -422,6 +429,7 @@ payload:
   - DOMAIN-SUFFIX,phind.com
   - DOMAIN-SUFFIX,pika.art
   - DOMAIN-SUFFIX,pixverse.ai
+  - DOMAIN-SUFFIX,plannotator.ai
   - DOMAIN-SUFFIX,poe.com
   - DOMAIN-SUFFIX,poecdn.net
   - DOMAIN-SUFFIX,qoder.com
@@ -465,6 +473,7 @@ payload:
   - DOMAIN-SUFFIX,topviewai.app
   - DOMAIN-SUFFIX,sonauto.ai
   - DOMAIN-SUFFIX,treblo.com
+  - DOMAIN-SUFFIX,tripo3d.ai
   - DOMAIN-SUFFIX,tunee.ai
   - DOMAIN-SUFFIX,tunee.net
   - DOMAIN-SUFFIX,typecast.ai
@@ -500,19 +509,13 @@ payload:
   - DOMAIN-SUFFIX,youmind.site
   - DOMAIN-SUFFIX,zed.dev
   - DOMAIN-SUFFIX,agentclientprotocol.com
-  - DOMAIN-SUFFIX,comfyci.org
   - DOMAIN-SUFFIX,dreamgen.com
-  - DOMAIN-SUFFIX,magnific.com
   - DOMAIN-SUFFIX,mozilla.ai
   - DOMAIN-SUFFIX,notegpt.io
-  - DOMAIN-SUFFIX,novelai.net
-  - DOMAIN-SUFFIX,oystermercury.top
-  - DOMAIN-SUFFIX,plannotator.ai
   - DOMAIN-SUFFIX,sider.ai
   - DOMAIN-SUFFIX,spicywriter.com
   - DOMAIN-SUFFIX,syntx.ai
   - DOMAIN-SUFFIX,talkai.info
-  - DOMAIN-SUFFIX,tripo3d.ai
   - DOMAIN-SUFFIX,typesafe.ai
   - DOMAIN-SUFFIX,undetectable.ai
   - DOMAIN,apple-events.akamaized.net

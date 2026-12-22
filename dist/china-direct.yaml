@@ -117329,6 +117329,7 @@ payload:
   - DOMAIN,yiyan.baidu.com
   - DOMAIN,aip.baidubce.com
   - DOMAIN,tsn.baidu.com
+  - DOMAIN-SUFFIX,happywan.cn
   - DOMAIN,api.modelarts-maas.com
   - DOMAIN,agent.xfyun.cn
   - DOMAIN,maas-api.cn-huabei-1.xf-yun.com
