@@ -61,6 +61,7 @@ payload:
   - DOMAIN-SUFFIX,antigravity-unleash.goog
   - DOMAIN-SUFFIX,net.coffee
   - DOMAIN-SUFFIX,302.ai
+  - DOMAIN-SUFFIX,agentclientprotocol.com
   - DOMAIN-SUFFIX,firefly.adobe.com
   - DOMAIN-SUFFIX,firefly.adobe.io
   - DOMAIN,api.inferera.com
@@ -371,6 +372,8 @@ payload:
   - DOMAIN-SUFFIX,murf.ai
   - DOMAIN-SUFFIX,musicgpt.com
   - DOMAIN-SUFFIX,noiz.ai
+  - DOMAIN-SUFFIX,notegpt.io
+  - DOMAIN-SUFFIX,notegpt.jp
   - DOMAIN-SUFFIX,novelai.net
   - DOMAIN-SUFFIX,novita.ai
   - DOMAIN,build.nvidia.com
@@ -415,6 +418,8 @@ payload:
   - DOMAIN-SUFFIX,searchgpt.com
   - DOMAIN-REGEX,^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$
   - DOMAIN-SUFFIX,openart.ai
+  - DOMAIN,clawhub.com
+  - DOMAIN,www.clawhub.com
   - DOMAIN-SUFFIX,clawhub.ai
   - DOMAIN-SUFFIX,openclaw.ai
   - DOMAIN-SUFFIX,opencode.ai
@@ -449,6 +454,7 @@ payload:
   - DOMAIN,runway-static-assets.s3.amazonaws.com
   - DOMAIN-SUFFIX,seaart.ai
   - DOMAIN-SUFFIX,seaart.me
+  - DOMAIN-SUFFIX,sider.ai
   - DOMAIN-SUFFIX,skyreels.ai
   - DOMAIN-SUFFIX,soundraw.io
   - DOMAIN-SUFFIX,ampcode.com
@@ -463,6 +469,7 @@ payload:
   - DOMAIN-SUFFIX,suno.ai
   - DOMAIN-SUFFIX,suno.com
   - DOMAIN-SUFFIX,synthesia.io
+  - DOMAIN-SUFFIX,syntx.ai
   - DOMAIN-SUFFIX,tabnine.com
   - DOMAIN-SUFFIX,tapnow.ai
   - DOMAIN-SUFFIX,tapnow.plus
@@ -477,6 +484,7 @@ payload:
   - DOMAIN-SUFFIX,tunee.ai
   - DOMAIN-SUFFIX,tunee.net
   - DOMAIN-SUFFIX,typecast.ai
+  - DOMAIN-SUFFIX,typesafe.ai
   - DOMAIN-SUFFIX,udio.com
   - DOMAIN-SUFFIX,v0.app
   - DOMAIN-SUFFIX,v0.dev
@@ -508,15 +516,10 @@ payload:
   - DOMAIN-SUFFIX,youmind.com
   - DOMAIN-SUFFIX,youmind.site
   - DOMAIN-SUFFIX,zed.dev
-  - DOMAIN-SUFFIX,agentclientprotocol.com
   - DOMAIN-SUFFIX,dreamgen.com
   - DOMAIN-SUFFIX,mozilla.ai
-  - DOMAIN-SUFFIX,notegpt.io
-  - DOMAIN-SUFFIX,sider.ai
   - DOMAIN-SUFFIX,spicywriter.com
-  - DOMAIN-SUFFIX,syntx.ai
   - DOMAIN-SUFFIX,talkai.info
-  - DOMAIN-SUFFIX,typesafe.ai
   - DOMAIN-SUFFIX,undetectable.ai
   - DOMAIN,apple-events.akamaized.net
   - DOMAIN,appleworldwidedeveloper.hb-api.omtrdc.net

@@ -117287,6 +117287,7 @@ payload:
   - IP-CIDR6,fc00::/7
   - IP-CIDR6,fe80::/10
   - IP-CIDR6,ff00::/8
+  - DOMAIN-SUFFIX,soiawork.cn
   - DOMAIN,bailian.console.aliyun.com
   - DOMAIN,qodercn-jb.oss-cn-hangzhou.aliyuncs.com
   - DOMAIN,token-plan.maas.qianwenaiapi.com
@@ -117329,6 +117330,9 @@ payload:
   - DOMAIN,yiyan.baidu.com
   - DOMAIN,aip.baidubce.com
   - DOMAIN,tsn.baidu.com
+  - DOMAIN,chatterfly.gtimg.com
+  - DOMAIN,chatterfly.tencent.com
+  - DOMAIN,mirror-cn.clawhub.com
   - DOMAIN-SUFFIX,happywan.cn
   - DOMAIN,api.modelarts-maas.com
   - DOMAIN,agent.xfyun.cn
@@ -117375,6 +117379,7 @@ payload:
   - DOMAIN,liblibai-web-static.liblib.cloud
   - DOMAIN-SUFFIX,longcat.ai
   - DOMAIN-SUFFIX,longcat.com
+  - DOMAIN,mcpworld.bdstatic.com
   - DOMAIN,cdn.hailuo.ai
   - DOMAIN,filecdn.minimax.chat
   - DOMAIN-SUFFIX,minimax.cn
@@ -117384,6 +117389,8 @@ payload:
   - DOMAIN,tc-nj-backend-ms-pub-cdn.mobvoi.com
   - DOMAIN-SUFFIX,mureka.cn
   - DOMAIN-SUFFIX,musicbuddy.cn
+  - DOMAIN,qcdn.zhaomi.cn
+  - DOMAIN,qncdn-file.zhaomi.cn
   - DOMAIN-SUFFIX,tianyin.163.com
   - DOMAIN,nie.res.netease.com
   - DOMAIN,nos.netease.com
@@ -117400,7 +117407,14 @@ payload:
   - DOMAIN-SUFFIX,ppio.com
   - DOMAIN,seko-resource.sensetime.com
   - DOMAIN-SUFFIX,seko.sensetime.com
+  - DOMAIN,dwg-aigc-paas.oss-cn-hangzhou.aliyuncs.com
+  - DOMAIN,senseavatar.sensetime.com
+  - DOMAIN-SUFFIX,senseavatar.ai
+  - DOMAIN,shunjingai.oss-cn-chengdu.aliyuncs.com
   - DOMAIN-SUFFIX,siliconflow.com
+  - DOMAIN,skillhub-1388575217.cos.accelerate.myqcloud.com
+  - DOMAIN,skillhub-1388575217.cos.ap-guangzhou.myqcloud.com
+  - DOMAIN,skillhub.tencent.com
   - DOMAIN-SUFFIX,stepfun.ai
   - DOMAIN-SUFFIX,tabbit.ai
   - DOMAIN,api.hunyuan.cloud.tencent.com
