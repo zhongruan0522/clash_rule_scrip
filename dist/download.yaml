@@ -2389,6 +2389,13 @@ payload:
   - DOMAIN,ttk2.nbaonlineservice.com
   - DOMAIN,udp-tracker.shittyurl.org
   - DOMAIN,xtremewrestlingtorrents.net
+  - DOMAIN,dht.ftorrent.com
+  - DOMAIN,dht.libtorrent.org
+  - DOMAIN,dht.transmissionbt.com
+  - DOMAIN,dht.wifi.pps.univ-paris-diderot.fr
+  - DOMAIN,router.bittorrent.com
+  - DOMAIN,router.bt.ouinet.work
+  - DOMAIN,router.utorrent.com
   - DOMAIN-SUFFIX,nyaatracker.com
   - DOMAIN-SUFFIX,ohys.net
   - DOMAIN-SUFFIX,213891.xyz
