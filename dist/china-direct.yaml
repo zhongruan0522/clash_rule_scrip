@@ -115829,6 +115829,7 @@ payload:
   - DOMAIN,ark-acg-cn-beijing.tos-cn-beijing.volces.com
   - DOMAIN,ark-content-generation-cn-beijing.tos-cn-beijing.volces.com
   - DOMAIN,ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com
+  - DOMAIN-SUFFIX,doubao.link
   - DOMAIN,cdn.wanx.aliyuncs.com
   - DOMAIN,wanx.biz.aliyun.com
   - DOMAIN,wanxiang.aliyun.com
