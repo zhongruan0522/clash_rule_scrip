@@ -115789,6 +115789,10 @@ payload:
   - DOMAIN,peiyinshenqi-1254161078.file.myqcloud.com
   - DOMAIN-SUFFIX,ppio.cn
   - DOMAIN-SUFFIX,ppio.com
+  - DOMAIN,rh-canvas-files.xiaoyaoyou.com
+  - DOMAIN,rh-canvas-static.xiaoyaoyou.com
+  - DOMAIN,rh-images.xiaoyaoyou.com
+  - DOMAIN-SUFFIX,runninghub.cn
   - DOMAIN,seko-resource.sensetime.com
   - DOMAIN-SUFFIX,seko.sensetime.com
   - DOMAIN,dwg-aigc-paas.oss-cn-hangzhou.aliyuncs.com
