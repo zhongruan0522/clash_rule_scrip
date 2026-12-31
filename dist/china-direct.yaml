@@ -1751,6 +1751,7 @@ payload:
   - DOMAIN-SUFFIX,carnoc.com
   - DOMAIN-SUFFIX,cas.cn
   - DOMAIN-SUFFIX,casarte.com
+  - DOMAIN-SUFFIX,cass.cn
   - DOMAIN-SUFFIX,cbern.com.cn
   - DOMAIN-SUFFIX,cbinews.com
   - DOMAIN-SUFFIX,cbjq.com
@@ -3032,6 +3033,7 @@ payload:
   - DOMAIN-SUFFIX,eefocus.com
   - DOMAIN-SUFFIX,eeo.com.cn
   - DOMAIN-SUFFIX,eeyy.com
+  - DOMAIN-SUFFIX,effirst.com
   - DOMAIN-SUFFIX,eflycloud.com
   - DOMAIN-SUFFIX,efunds.com.cn
   - DOMAIN-SUFFIX,egsea.com
@@ -5597,6 +5599,7 @@ payload:
   - DOMAIN-SUFFIX,nga.cn
   - DOMAIN-SUFFIX,ngabbs.com
   - DOMAIN-SUFFIX,ngacn.cc
+  - DOMAIN-SUFFIX,ngarihealth.com
   - DOMAIN-SUFFIX,nia-teams.com
   - DOMAIN-SUFFIX,nic.xin
   - DOMAIN-SUFFIX,nicezhuanye.com
@@ -5745,6 +5748,7 @@ payload:
   - DOMAIN-SUFFIX,originalstatic.com
   - DOMAIN-SUFFIX,originalvod.com
   - DOMAIN-SUFFIX,osbdf.com
+  - DOMAIN-SUFFIX,oschina.cn
   - DOMAIN-SUFFIX,oschina.net
   - DOMAIN-SUFFIX,oshwhub.com
   - DOMAIN-SUFFIX,oss-cn-beijing.aliyuncs.com
@@ -36589,7 +36593,6 @@ payload:
   - DOMAIN-SUFFIX,eff-soft.com
   - DOMAIN-SUFFIX,effapp.com
   - DOMAIN-SUFFIX,efficient.hk
-  - DOMAIN-SUFFIX,effirst.com
   - DOMAIN-SUFFIX,efglobal-gy.com
   - DOMAIN-SUFFIX,efindtravel.com
   - DOMAIN-SUFFIX,efivestar.com
@@ -70229,7 +70232,6 @@ payload:
   - DOMAIN-SUFFIX,ngaacdn.net
   - DOMAIN-SUFFIX,ngaagslb.com
   - DOMAIN-SUFFIX,ngaagslb.net
-  - DOMAIN-SUFFIX,ngarihealth.com
   - DOMAIN-SUFFIX,ngc-marine.com
   - DOMAIN-SUFFIX,ngcgears.com
   - DOMAIN-SUFFIX,ngctransmission.com
